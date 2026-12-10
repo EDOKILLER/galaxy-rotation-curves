@@ -1,0 +1,83 @@
+=== AUTOTEST Curve di rotazione 1.0 – 25/11/2026 15:45:50
+Python 3.14.4, numpy 2.3.5, scipy 1.16.3, matplotlib 3.10.7+dfsg1
+--- 1. Calcoli (senza dati)
+  OK   massa di Burkert (formula contro integrale)  – 4.2343e+09 / 4.2343e+09
+  OK   velocità pISO (formula contro integrale)
+  OK   NFW: V(r200) = V200  – 150.000000
+  OK   MOND, regime profondo
+  OK   MOND, regime newtoniano
+  OK   Via Lattea: stelle del modello I al Sole  – 183.8 km/s
+  OK   galassia simulata: NFW ritrovato  – V200 139.2 (150), c 10.2 (8), Υ 0.47 (0,6), χ²ᵣ 1.33
+  OK   galassia simulata: NFW con Υ fisso  – χ²ᵣ 1.42
+  OK   galassia simulata: MOND gira  – χ²ᵣ 9.60
+--- 2. Finestra e dati veri
+   · carico il catalogo (SPARC, M 33, Via Lattea, Li et al. 2020)…
+   · SPARC: 175 galassie, 3391 punti (VizieR (Harvard mirror) J/AJ/152/157)
+   · M 33: 353 punti (Kam+2017)
+   · Via Lattea: nessun curva_di_rotazione.csv di Idrogeno trovato in /home/edo/Scrivania/Astronomia/Idrogeno
+   · Li+2020: adattamenti pubblicati per 175 galassie
+   · pronto: 177 galassie; nessuna curva SALSA trovata (pulsante «Curva SALSA…»)
+  OK   massa di Burkert (formula contro integrale)  – 4.2343e+09 / 4.2343e+09
+  OK   velocità pISO (formula contro integrale)
+  OK   NFW: V(r200) = V200  – 150.000000
+  OK   MOND, regime profondo
+  OK   MOND, regime newtoniano
+  OK   Via Lattea: stelle del modello I al Sole  – 183.8 km/s
+  OK   galassia simulata: NFW ritrovato  – V200 139.2 (150), c 10.2 (8), Υ 0.47 (0,6), χ²ᵣ 1.33
+  OK   galassia simulata: NFW con Υ fisso  – χ²ᵣ 1.42
+  OK   galassia simulata: MOND gira  – χ²ᵣ 9.60
+  OK   catalogo SPARC: 175 galassie  – 175
+  OK   NGC 3198: 43 punti fino a 44 kpc
+  OK   NGC 3198 Burkert: Υ tra 0,4 e 0,9 e χ²ᵣ < 3  – Υ 0.70 (Li+2020 0,66), χ²ᵣ 1.41 (Li 1,47)
+  OK   NGC 3198 NFW: Υ tra 0,3 e 0,7 e χ²ᵣ < 3  – Υ 0.46 (Li 0,47), V200 111 (Li 110), c 10.3 (Li 10,4), χ²ᵣ 1.39 (Li 1,46)
+  OK   DDO 154 dominata dalla materia oscura (> 85 % all'ultimo raggio)  – 87 %
+  OK   Tully-Fisher: pendenza tra 3,3 e 4,3  – 3.48, dispersione 0.23 dex
+  OK   relazione delle accelerazioni: dispersione < 0,2 dex  – 3166 punti, media -0.026, dispersione 0.177 dex
+  OK   M 33: curva fino a 20–25 kpc  – 353 punti, Rmax 23.0 kpc
+  OK   Via Lattea: NFW sui dati (χ²ᵣ < 3)  – V200 127 km/s, c 11.3, M200 6.45e+11 Msun (Eilers: Mvir 7,25e11)
+   · scheda salvata: /tmp/curve_rotazione_autotest_pqtqxx3e/2026-11-25_15-46/NGC_3198_rotation_curve.pdf, /tmp/curve_rotazione_autotest_pqtqxx3e/2026-11-25_15-46/NGC_3198_rotation_curve.png
+   · adatto i quattro modelli a tutte le galassie…
+   · adattamenti: 1/177 galassie (0 s)
+   · adattamenti: 11/177 galassie (3 s)
+   · adattamenti: 21/177 galassie (5 s)
+   · adattamenti: 31/177 galassie (8 s)
+   · adattamenti: 41/177 galassie (10 s)
+   · adattamenti: 51/177 galassie (12 s)
+   · adattamenti: 61/177 galassie (15 s)
+   · adattamenti: 71/177 galassie (18 s)
+   · adattamenti: 81/177 galassie (20 s)
+   · adattamenti: 91/177 galassie (24 s)
+   · adattamenti: 101/177 galassie (27 s)
+   · adattamenti: 111/177 galassie (29 s)
+   · adattamenti: 121/177 galassie (32 s)
+   · adattamenti: 131/177 galassie (35 s)
+   · adattamenti: 141/177 galassie (37 s)
+   · adattamenti: 151/177 galassie (39 s)
+   · adattamenti: 161/177 galassie (42 s)
+   · adattamenti: 171/177 galassie (44 s)
+   · adattamenti finiti: 177 galassie in 46 s
+   · salvati: /tmp/curve_rotazione_autotest_pqtqxx3e/2026-11-25_15-46/halo_fits_all_galaxies.csv, /tmp/curve_rotazione_autotest_pqtqxx3e/2026-11-25_15-46/rotation_curves_summary.pdf
+matplotlib/_constrained_layout.py:151: UserWarning: constrained_layout not applied because axes sizes collapsed to zero.  Try making figure larger or Axes decorations smaller.
+  modello migliore: {'NFW': 27, 'Burkert': 89, 'pISO': 56, 'MOND': 3}; χ² mediani NFW 1.23, Burkert 0.71, pISO 0.80, MOND 3.51
+  confronto Υ (Burkert) con Li+2020: 175 galassie, differenza mediana -0.001 dex, dispersione 0.119 dex
+--- 3. Controllo della finestra (libreria comune)
+  scala 100 %: finestra 2704×1456 pixel, riga 49 px, dpi grafici 250
+  scala 150 %: finestra 2704×1456 pixel, riga 73 px, dpi grafici 372
+  scala 200 %: finestra 2704×1456 pixel, riga 96 px, dpi grafici 490
+  2237 controlli della finestra, 0 problemi
+--- RIASSUNTO
+  OK   calcoli  – 9/9
+  OK   calcoli sui dati veri  – 18/18
+  OK   galassia NGC3198
+  OK   galassia VIA_LATTEA
+  OK   galassia M33
+  OK   galassia DDO154
+  OK   galassia NGC7331
+  OK   massa/luce fissa  – Υ = 0.55
+  OK   ricerca «ddo 154»  – DDO154
+  OK   scheda PDF + PNG  – NGC_3198_rotation_curve.pdf 55 kB
+  OK   tutte le galassie (CSV + PDF)  – 177 galassie in 51 s
+  OK   Υ come Li+2020 (entro 0,15 dex in mediana)
+  OK   finestra  – 2237 controlli, 0 problemi
+  OK   nessun errore nella finestra
+14/14 – AUTOTEST SUPERATO
